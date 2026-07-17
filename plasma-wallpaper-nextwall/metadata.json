@@ -1,0 +1,19 @@
+{
+    "KPlugin": {
+        "Name": "NextWall",
+        "Description": "Custom online wallpaper rotation engine with key/keyword filters.",
+        "Icon": "preferences-desktop-wallpaper",
+        "Id": "org.kde.plasma.nextwall",
+        "Category": "Wallpaper",
+        "ServiceTypes": [
+            "Plasma/Wallpaper"
+        ],
+        "Version": "1.0.0",
+        "Authors": [
+            {
+                "Name": "NextWall Developer"
+            }
+        ]
+    },
+    "KPackageStructure": "Plasma/Wallpaper"
+}
